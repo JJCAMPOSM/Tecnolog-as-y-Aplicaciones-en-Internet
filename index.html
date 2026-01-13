@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contrato de Aprendizaje</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- html2pdf.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <div class="controls">
+        <button id="downloadBtn" class="btn-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Descargar PDF
+        </button>
+    </div>
+
+    <div id="contract-content" class="container">
+        <header class="header">
+            <h1>Contrato de Aprendizaje</h1>
+            <p class="subtitle">Acuerdo Profesional de Desarrollo Académico</p>
+
+            <div class="parties">
+                <div class="party">
+                    <span class="label">CLIENTE (DOCENTE)</span>
+                    <span class="value">Ivan Isay Guerra Lopez</span>
+                </div>
+                <div class="party">
+                    <span class="label">DESARROLLADOR (ESTUDIANTE)</span>
+                    <span class="value">Jose De Jesus Campos Mondragon</span>
+                </div>
+            </div>
+
+            <div class="meta-info">
+                <div class="meta-item">
+                    <span class="label">MATERIA</span>
+                    <span class="value">Tecnologías y Aplicaciones en Internet</span>
+                </div>
+                <div class="meta-item">
+                    <span class="label">GRUPO</span>
+                    <span class="value">Grupo S202</span>
+                </div>
+                <div class="meta-item">
+                    <span class="label">FECHA</span>
+                    <span class="value" id="current-date"></span>
+                </div>
+            </div>
+        </header>
+
+        <section class="section evaluation">
+            <h2>1. Porcentajes de Evaluación</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Criterio</th>
+                            <th>1er Parcial</th>
+                            <th>2do Parcial</th>
+                            <th>3er Parcial</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Evidencia de Conocimiento</td>
+                            <td>40%</td>
+                            <td>40%</td>
+                            <td>10%</td>
+                        </tr>
+                        <tr>
+                            <td>Evidencia de Desempeño</td>
+                            <td>20%</td>
+                            <td>20%</td>
+                            <td>10%</td>
+                        </tr>
+                        <tr>
+                            <td>Evidencia de Producto</td>
+                            <td>20%</td>
+                            <td>20%</td>
+                            <td>30%</td>
+                        </tr>
+                        <tr>
+                            <td>Proyecto Integrador</td>
+                            <td>20%</td>
+                            <td>20%</td>
+                            <td>50%</td>
+                        </tr>
+                        <tr class="total-row">
+                            <td><strong>Total</strong></td>
+                            <td><strong>100%</strong></td>
+                            <td><strong>100%</strong></td>
+                            <td><strong>100%</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section calendar">
+            <h2>2. Calendario de Parciales</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="date">03-02-26</div>
+                    <div class="event">1er Parcial</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="date">10-03-26</div>
+                    <div class="event">2do Parcial</div>
+                </div>
+                <div class="timeline-item">
+                    <div class="date">14-04-26</div>
+                    <div class="event">3er Parcial</div>
+                </div>
+                <div class="timeline-item final">
+                    <div class="date">20-04-26</div>
+                    <div class="event">Final</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section guidelines">
+            <h2>3. Lineamientos de Materia y Classroom</h2>
+            <ul class="guidelines-list">
+                <li><strong>1. Asistencia:</strong> Se requiere 80% de asistencia para tener derecho a evaluación
+                    parcial y 80% de trabajos en clase.</li>
+                <li><strong>2. Tolerancia:</strong> Se permiten 10 minutos de tolerancia. Después de este tiempo se
+                    puede permanecer en clase, pero sin asistencia (Solo 7:00 a.m. y 14:00 p.m.).</li>
+                <li><strong>3. Justificantes:</strong> Las faltas deben justificarse vía correo institucional en máx. 24
+                    horas posteriores. Solo se aceptan recetas médicas y citatorios jurídicos validados por el tutor.
+                </li>
+                <li><strong>4. Entregas:</strong> Tareas y trabajos se suben a Classroom individualmente. No se reciben
+                    extemporáneos salvo justificante validado.</li>
+                <li><strong>5. Puntualidad:</strong> Demoras sin justificante válido no se aceptan.</li>
+                <li><strong>6. Plataforma:</strong> Utilizar correo institucional para Google Classroom.</li>
+                <li><strong>7. Plagio:</strong> Plagio en trabajos/exámenes condiciona a reprobar la asignatura y
+                    reporte al área correspondiente.</li>
+                <li><strong>8. Deshonestidad:</strong> Sancionada reprobando el parcial sin derecho a examen final.</li>
+                <li><strong>9. Indisciplina:</strong> 1ra llamada de atención, 2da abandono de aula. Tres incidencias
+                    anulan derecho a examen final o parcial.</li>
+                <li><strong>10. Dispositivos:</strong> Laptops/móviles limitados a uso exclusivo de actividades
+                    requeridas.</li>
+                <li><strong>11. Audífonos:</strong> Prohibido su uso durante la clase.</li>
+                <li><strong>12. Alimentos:</strong> Prohibido comer y/o tomar líquidos en el salón.</li>
+                <li><strong>13. Mobiliario:</strong> Prohibido sentarse en mesas o columpiarse en sillas.</li>
+            </ul>
+        </section>
+
+        <section class="section commitments">
+            <h2>4. Compromisos</h2>
+            <div class="commitments-grid">
+                <div class="commitment-card student">
+                    <h3>Del Desarrollador (Estudiante)</h3>
+                    <ul>
+                        <li>Entregar tareas y trabajos en tiempo y forma.</li>
+                        <li>Asistir al menos al 80% de las clases.</li>
+                        <li>Respetar a compañeros y docente en todo momento.</li>
+                        <li>Aprovechar al máximo las clases y el aprendizaje provisto.</li>
+                    </ul>
+                </div>
+                <div class="commitment-card teacher">
+                    <h3>Del Cliente (Docente)</h3>
+                    <ul>
+                        <li>Asignar actividades y prácticas necesarias.</li>
+                        <li>Guiar en el contenido de la materia.</li>
+                        <li>Asegurar que el estudiante sea autodidacta.</li>
+                        <li>Reprobar si no hay responsabilidad en el conocimiento y deberes.</li>
+                        <li>Solicitar y revisar minuciosamente proyectos de materia e integrador.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section signatures">
+            <div class="signature-block">
+                <div class="line"></div>
+                <p>Ivan Isay Guerra Lopez</p>
+                <span class="role">Docente</span>
+            </div>
+            <div class="signature-block">
+                <div class="line"></div>
+                <p>Jose De Jesus Campos Mondargon</p>
+                <span class="role">Estudiante</span>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Generado el <span id="footer-date"></span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
